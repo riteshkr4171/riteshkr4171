@@ -13,7 +13,7 @@
 - 🔭 Currently working on CRM System
 - 🌱 Learning Advanced Web Development
 - 💬 Ask me about PHP, MySQL, JavaScript, HTML, CSS
-- 📫 Email: your-email@example.com
+- 📫 Email: your-ritesh4171@gmail.com
 
 ## Skills
 
